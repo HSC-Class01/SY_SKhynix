@@ -7377,3 +7377,266 @@ year,period,period_order,category,report_code,fs_div,sj_div,account_id,account_n
 2026,Q1,1,quarterly,11013,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,0,,제 79 기 1분기,KRW
 2026,Q1,1,quarterly,11013,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,0,,제 79 기 1분기,KRW
 2026,Q1,1,quarterly,11013,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,3984135000000,,제 79 기 1분기,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_Assets,자산총계,391800038000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CurrentAssets,유동 자산,195941926000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,38324414000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CurrentInvestments,단기투자자산,38209906000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CurrentTaxAssets,당기 법인세자산,24813000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CurrentTradeReceivables,매출채권,59115844000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_Inventories,재고자산,19355772000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherCurrentAssets,기타 유동 자산,2210084000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherCurrentFinancialAssets,기타금융자산,5349000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherCurrentReceivables,기타수취채권,770462000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,37925282000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_NoncurrentAssets,비유동 자산,195858112000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,1059702000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_IntangibleAssetsAndGoodwill,무형자산,4274063000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_InvestmentAccountedForUsingEquityMethod,관계기업 및 공동기업투자,1233382000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_InvestmentProperty,투자부동산,179000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_NoncurrentInvestmentsOtherThanInvestmentsAccountedForUsingEquityMethod,장기투자자산,83998379000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_NoncurrentRecognisedAssetsDefinedBenefitPlan,종업원급여자산,1706260000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherNoncurrentAssets,기타 비유동 자산,285511000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타금융자산,3516600000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherNoncurrentReceivables,기타수취채권,304142000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,97211093000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_RightofuseAssets,사용권자산,2268801000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_Equity,자본총계,309087581000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유지분,308494939000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,dart_CapitalSurplus,자본잉여금,51340802000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본,-27606348000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,-492779000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_IssuedCapital,자본금,3746602000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금,281506662000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,592642000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_EquityAndLiabilities,부채및자본총계,391800038000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CurrentLiabilities,유동 부채,62903474000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,dart_CurrentNontradePayables,기타지급채무,17550507000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,dart_ShortTermOtherPayables,미지급금,8833440000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings,차입금,4555314000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CurrentLeaseLiabilities,리스부채,465357000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기 법인세부채,27571406000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherCurrentFinancialLiabilities,기타금융부채,504000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타유동부채,1062150000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherShorttermProvisions,충당부채,130956000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_TradeAndOtherCurrentPayablesToTradeSuppliers,매입채무,2733840000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_Liabilities,부채총계,82712457000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동 부채,19808983000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,dart_NoncurrentNontradePayables,기타지급채무,32316000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,5728690000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_LongtermBorrowings,차입금,11244276000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,리스부채,1862814000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_NoncurrentRecognisedLiabilitiesDefinedBenefitPlan,확정급여부채,76411000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherNoncurrentFinancialLiabilities,기타금융부채,855000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타비유동부채,551200000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,BS,ifrs-full_OtherNoncurrentPayables,장기미지급금,312421000000,,제 79 기 3분기말,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,dart_OperatingIncomeLoss,영업이익,83333818000000,181486709000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,dart_OtherGains,기타영업외수익,18565000000,47426000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,dart_OtherLosses,기타영업외비용,71261000000,131678000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,6319118000000,15836997000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ComprehensiveIncome,분기총포괄이익,34387132000000,170739097000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,비지배지분,190809000000,323795000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업의 소유주지분,34196323000000,170415302000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_CostOfSales,매출원가,14962547000000,39186810000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당분기순이익,54773,243776,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당분기순이익,54454,242279,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_FinanceCosts,금융비용,12170116000000,18834502000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_FinanceIncome,금융수익,-20429273000000,62485891000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_GrossProfit,매출총이익,89652936000000,197323706000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용,10932907000000,50989618000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_OtherComprehensiveIncome,법인세차감후 기타포괄손익,-5388461000000,-3304998000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되는 포괄손익,-5362868000000,-3205135000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,-165000000,-8507000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,-5234778000000,-3151312000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,-127925000000,-45316000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되지 않는 포괄손익,-25593000000,-99863000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,-25593000000,-99863000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ProfitLoss,분기순이익,39775593000000,174044095000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분,241201000000,359291000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업의 소유주지분,39534392000000,173684804000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익,50708500000000,225033713000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_Revenue,매출액,104615483000000,236510516000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CIS,ifrs-full_ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod,지분법투자 관련 손익,26767000000,-20133000000,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초 현금및현금성자산,14923766000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,분기말 현금및현금성자산,38324414000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동 현금흐름,3163284000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_AcquisitionOfTreasuryShares,자기주식의 취득,28841739000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_DispositionOfTreasuryShares,자기주식의 처분,27872000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금의 지급,1866227000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities,기타,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_PaymentsFromChangesInOwnershipInterestsInSubsidiaries,종속회사 유상증자 및 소유지분변동,-28305000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의 상환,423603000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities,차입금의 차입,4195055000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_ProceedsFromIssuingShares,유상증자,39142782000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities,차입금의 상환,9099161000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동 현금흐름,-124279856000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_ProceedsFromSalesOfLoansAndReceivables,기타수취채권의 감소,128966000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_ProceedsFromSalesOfNonCurrentAssetsOrDisposalGroupsClassifiedAsHeldForSale,매각예정자산의 처분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_ProceedsFromSalesOfOtherFinancialAssets,기타금융자산의 감소,1325000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 감소,18862102000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_PurchaseOfLoansAndReceivables,기타수취채권의 증가,18177000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_PurchaseOfOtherFinancialAssets,기타금융자산의 증가,20574504000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 증가,32612511000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,-표준계정코드 미사용-,장기투자자산의 처분,10699796000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,-표준계정코드 미사용-,장기투자자산의 취득,38396681000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_CashFlowsFromUsedInDecreaseIncreaseInShorttermDepositsAndInvestments,단기투자자산의 순증감,-31662282000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities,사업결합으로 인한 현금유출,605000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities,파생상품거래로 인한 현금유입,1222000000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 수령,13331000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 처분,109000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_ProceedsFromSalesOfInvestmentsAccountedForUsingEquityMethod,관계기업투자주식의 처분,8070000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,20871000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,960924000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_PurchaseOfInterestsInInvestmentsAccountedForUsingEquityMethod,관계기업투자주식의 취득,12100000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,30998642000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동 현금흐름,145634314000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_CashFlowsFromUsedInOperations,영업으로부터 창출된 현금흐름,156675726000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금의 수취,14017349000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세의 납부,24902334000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자의 지급,799856000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자의 수취,643429000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,현금및현금성자산의 환율변동효과,-1117094000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의 순증감,23400648000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_EquityAtBeginningOfPeriod,분기초자본,120666751000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_EquityAtBeginningOfPeriod,분기초자본,150573000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_EquityAtBeginningOfPeriod,분기초자본,120516178000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_EquityAtBeginningOfPeriod,분기초자본,-1348598000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_EquityAtBeginningOfPeriod,분기초자본,2676862000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_EquityAtBeginningOfPeriod,분기초자본,106576548000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_EquityAtBeginningOfPeriod,분기초자본,3657652000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_EquityAtBeginningOfPeriod,분기초자본,8953714000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ComprehensiveIncome,분기총포괄이익,34387132000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ComprehensiveIncome,분기총포괄이익,323795000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ComprehensiveIncome,분기총포괄이익,170415302000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ComprehensiveIncome,분기총포괄이익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ComprehensiveIncome,분기총포괄이익,-3169641000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ComprehensiveIncome,분기총포괄이익,173584943000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ComprehensiveIncome,분기총포괄이익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ComprehensiveIncome,분기총포괄이익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,-165000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,-8507000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,-8507000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnCashFlowHedgesNetOfTax,파생상품평가손익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,-5234778000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,-35494000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,-3115818000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,-3115818000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,-25593000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,-2000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,-99861000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,-99861000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ProfitLoss,분기순이익,39775593000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ProfitLoss,분기순이익,359291000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ProfitLoss,분기순이익,173684804000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ProfitLoss,분기순이익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ProfitLoss,분기순이익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ProfitLoss,분기순이익,173684804000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ProfitLoss,분기순이익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ProfitLoss,분기순이익,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,-127925000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,-45316000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,-45316000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,관계기업의 기타포괄손익에 대한 지분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_Equity,자본총계,309087581000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_Equity,자본총계,592642000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_Equity,자본총계,308494939000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_Equity,자본총계,-27606348000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_Equity,자본총계,-492779000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_Equity,자본총계,281506662000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_Equity,자본총계,3746602000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_Equity,자본총계,51340802000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,자본에 직접 반영된 소유주와의 거래 합계,17681733000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,자본에 직접 반영된 소유주와의 거래 합계,118274000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,자본에 직접 반영된 소유주와의 거래 합계,17563459000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,자본에 직접 반영된 소유주와의 거래 합계,-26257750000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,자본에 직접 반영된 소유주와의 거래 합계,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,자본에 직접 반영된 소유주와의 거래 합계,1345171000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,자본에 직접 반영된 소유주와의 거래 합계,88950000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,자본에 직접 반영된 소유주와의 거래 합계,42387088000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상 범위의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상 범위의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상 범위의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상 범위의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상 범위의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상 범위의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상 범위의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상 범위의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_TransferFromCapitalSurplusToRetainedEarnings,자본잉여금의 이익잉여금 전입,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_TransferFromCapitalSurplusToRetainedEarnings,자본잉여금의 이익잉여금 전입,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_TransferFromCapitalSurplusToRetainedEarnings,자본잉여금의 이익잉여금 전입,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_TransferFromCapitalSurplusToRetainedEarnings,자본잉여금의 이익잉여금 전입,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_TransferFromCapitalSurplusToRetainedEarnings,자본잉여금의 이익잉여금 전입,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_TransferFromCapitalSurplusToRetainedEarnings,자본잉여금의 이익잉여금 전입,4083635000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_TransferFromCapitalSurplusToRetainedEarnings,자본잉여금의 이익잉여금 전입,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,dart_TransferFromCapitalSurplusToRetainedEarnings,자본잉여금의 이익잉여금 전입,-4083635000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_CancellationOfTreasuryShares,자기주식의 소각,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_CancellationOfTreasuryShares,자기주식의 소각,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_CancellationOfTreasuryShares,자기주식의 소각,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_CancellationOfTreasuryShares,자기주식의 소각,872237000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_CancellationOfTreasuryShares,자기주식의 소각,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_CancellationOfTreasuryShares,자기주식의 소각,-872237000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_CancellationOfTreasuryShares,자기주식의 소각,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_CancellationOfTreasuryShares,자기주식의 소각,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_DividendsPaid,배당금의 지급,1866227000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_DividendsPaid,배당금의 지급,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_DividendsPaid,배당금의 지급,1866227000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_DividendsPaid,배당금의 지급,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_DividendsPaid,배당금의 지급,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_DividendsPaid,배당금의 지급,1866227000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_DividendsPaid,배당금의 지급,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_DividendsPaid,배당금의 지급,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 소유지분의 변동,452102000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 소유지분의 변동,36383000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 소유지분의 변동,415719000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 소유지분의 변동,14000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 소유지분의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 소유지분의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 소유지분의 변동,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 소유지분의 변동,415705000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughSharebasedPaymentTransactions,주식선택권의 부여/행사,3675313000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughSharebasedPaymentTransactions,주식선택권의 부여/행사,81891000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughSharebasedPaymentTransactions,주식선택권의 부여/행사,3593422000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughSharebasedPaymentTransactions,주식선택권의 부여/행사,3588530000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughSharebasedPaymentTransactions,주식선택권의 부여/행사,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughSharebasedPaymentTransactions,주식선택권의 부여/행사,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughSharebasedPaymentTransactions,주식선택권의 부여/행사,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IncreaseDecreaseThroughSharebasedPaymentTransactions,주식선택권의 부여/행사,4892000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,39142782000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,39142782000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,88950000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,39053832000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,30976440000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,30976440000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,30976440000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,7254203000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,7254203000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,257909000000,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,0,,제 79 기 3분기,KRW
+2026,Q3,3,quarterly,11014,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식의 처분,6996294000000,,제 79 기 3분기,KRW
